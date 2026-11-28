@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1-score,ROC-AUC,CV mean accuracy
+Decision Tree,0.907,0.9286,0.8125,0.8667,0.9086,0.9461
+Random Forest,0.8837,0.8667,0.8125,0.8387,0.9826,0.9668
+Neural Network,0.9651,0.9677,0.9375,0.9524,0.9907,0.9793

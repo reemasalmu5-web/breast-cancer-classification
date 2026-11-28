@@ -1,0 +1,4 @@
+,CV mean accuracy,CV std
+Decision Tree,0.9461,0.0248
+Random Forest,0.9668,0.0222
+Neural Network,0.9793,0.0146

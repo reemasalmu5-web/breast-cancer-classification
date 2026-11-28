@@ -1,0 +1,4 @@
+,Train acc,Validation acc,Test acc,Gap (Train - Test)
+Decision Tree,0.9849,0.9412,0.907,0.0779
+Random Forest,1.0,0.9882,0.8837,0.1163
+Neural Network,0.9925,0.9765,0.9651,0.0273
